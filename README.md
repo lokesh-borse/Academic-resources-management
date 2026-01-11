@@ -93,5 +93,7 @@ Open-source community contributions
 
 🔗 Contact
 Created by Lokesh Borse
+Contribution by Aditya Mane
+
 🔗 GitHub Profile
 
